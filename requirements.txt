@@ -1,0 +1,25 @@
+# Core numerical & scientific computing
+numpy>=1.26,<2.3
+pandas>=2.2
+scipy>=1.11
+
+# Visualization
+matplotlib>=3.8
+seaborn>=0.13
+
+# Progress bars & logging
+tqdm>=4.66
+rich>=13.7
+
+# Signal processing & feature engineering
+scikit-learn>=1.4
+tsfresh>=0.20.2
+sktime>=0.31.0
+pyyaml>=6.0.1
+
+
+# pip install --index-url https://download.pytorch.org/whl/cu121 torch torchvision torchaudio  # for enabling GPU
+# pip install pytorch-lightning>=2.2.0  # cleaner training loops, logging, checkpointing
+# pip install tensorboard>=2.16.0  # visualize training metrics
+
+
